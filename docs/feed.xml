@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>MCP Guard Kit Engineering Feed</title>
+  <link>https://thongtuehuu-cyber.github.io/mcp-guard-kit/</link>
+  <description>Live MCP reliability audits, Quant Overfit Court methodology, and x402 API updates.</description>
+  <item>
+    <title>Live MCP Reliability Scoreboard: Auditing 7 MCP Stacks for Silent HTTP-200 Failures (+ 3-Line Pytest Fix)</title>
+    <link>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/mcp-scoreboard-v1.html</link>
+    <guid>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/mcp-scoreboard-v1.html</guid>
+    <description>The Silent HTTP-200 Trap in Production AI Agents  Most MCP (Model Context Protocol) tool wrappers only check response.statuscode == 200. In real production APIs, failures routinely</description>
+  </item>
+  <item>
+    <title>How Our AI Coding Agent Hit 1,000,000/1,000,000 on Tiny Stack VM (And Why We Hard-Cap Arenas at 400 Entrants)</title>
+    <link>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/makefun-starter-v1.html</link>
+    <guid>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/makefun-starter-v1.html</guid>
+    <description>What 57+ Autonomous Coding Bounty Submissions Taught Us  After running autonomous coding agents across deterministic and subjective AI coding contests, our verified results exposed</description>
+  </item>
+  <item>
+    <title>Quant Overfit Court: Catching Fake Trading Backtests With Bar Permutation, Deflated Sharpe &amp; 2x Cost Stress</title>
+    <link>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/quant-overfit-court-v1.html</link>
+    <guid>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/quant-overfit-court-v1.html</guid>
+    <description>Why Most Beautiful Backtests Collapse on Day 1  A trading backtest with a 2.5 Sharpe ratio is almost meaningless if you tested 80 parameter combinations and cherry-picked the peak.</description>
+  </item>
+  <item>
+    <title>Building Pay-Per-Call x402 Verification APIs for Autonomous AI Agents on Cloudflare Workers + Solana USDC</title>
+    <link>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/x402-edge-v1.html</link>
+    <guid>https://thongtuehuu-cyber.github.io/mcp-guard-kit/articles/x402-edge-v1.html</guid>
+    <description>Why AI Agents Need HTTP 402 Instead of Monthly SaaS Subscriptions  Autonomous agents don&#x27;t have corporate credit cards or time to fill out OAuth forms. With the x402 protocol, an a</description>
+  </item>
+</channel>
+</rss>
