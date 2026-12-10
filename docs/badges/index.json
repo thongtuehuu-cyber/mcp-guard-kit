@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-10T14:00:57.702383+00:00",
+  "generated_at": "2026-12-10T18:05:04.303960+00:00",
   "base_url": "https://thongtuehuu-cyber.github.io/mcp-guard-kit/badges",
   "badges": [
-    "apify-apify-mcp-server.svg",
-    "emirmrkaljevic-usb-rea.svg",
+    "firecrawl-firecrawl-mcp-server.svg",
     "github-github-mcp-server.svg",
+    "keptinventory-kept.svg",
     "langchain-ai-langchain-mcp-adapters.svg",
     "mcp-guard-scoreboard.svg",
+    "modelcontextprotocol-inspector.svg",
     "modelcontextprotocol-servers.svg",
     "n8n-io-n8n.svg",
-    "pugarte7-spanish-top-tech-companies.svg",
     "punkpeye-awesome-mcp-servers.svg",
     "supabase-community-supabase-mcp.svg",
     "thongtuehuu-cyber-mcp-guard-kit.svg",
-    "webiny-webiny-js.svg",
-    "wonderwhy-er-desktopcommandermcp.svg",
-    "zhouxiaoka-autoclip.svg"
+    "utensils-mcp-nixos.svg",
+    "vstorm-co-agenticos.svg"
   ]
 }
